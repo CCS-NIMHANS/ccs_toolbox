@@ -30,4 +30,27 @@ try:
 except ImportError:
     pass
 
+try:
+    from . import dfa_fei
+    from .dfa_fei import (
+        compute_dfa_fei,
+        compute_band_biomarkers,
+        compute_spectrum_biomarkers,
+    )
+except ImportError:
+    pass
+
+try:
+    from . import connectivity
+    from .connectivity import (
+        compute_connectivitygraphtheory,
+        compute_mnebivariateconnectivity,
+        compute_fritesbivariateconnectivity,
+        compute_frites_gc_connectivity,
+        compute_cccbivariateconnectivity,
+        merge_channel_features,
+    )
+except ImportError:
+    pass
+
 __version__ = "0.1.0"

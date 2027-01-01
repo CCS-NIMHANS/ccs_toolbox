@@ -153,4 +153,4 @@ python verify_ccstools.py
 
 ## Licence
 
-This project is released under the MIT License. See `LICENSE` for details.
+This repository is provided for **non-commercial academic and research use only** (it is **not** released under the MIT License). See [`LICENSE`](LICENSE) for details. Bundled or adapted third-party research modules (including GEDAI under academic/non-commercial terms and MNE-ASR under BSD-3-Clause) remain subject to their respective upstream licences.

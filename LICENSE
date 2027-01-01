@@ -1,16 +1,28 @@
-MIT License
+Academic & Non-Commercial Research Licence
 
-Copyright (c) 2024-2026 Arun Sasidharan
+Copyright (c) 2024-2026 Arun Sasidharan & Centre for Consciousness Studies,
+NIMHANS, Bengaluru, India.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this repository and associated documentation files (the "Software"), to use,
+copy, modify, and redistribute the Software solely for non-commercial academic,
+scientific research, and educational purposes, subject to the following
+conditions:
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Attribution: The above copyright notice and this licence notice shall be
+   included in all copies or substantial portions of the Software.
+2. Non-commercial use only: Commercial use, sale, sublicensing, or inclusion in
+   a commercial product or service is not permitted without prior written
+   permission from the copyright holder.
+3. Third-party research modules: Bundled or adapted third-party modules retain
+   their own upstream licences and terms, which are NOT replaced by this notice:
+   - GEDAI (`ccstools/ccs_eeg/gedai/`): subject to the academic, non-commercial
+     licence of the original GEDAI authors.
+   - MNE-ASR (`ccstools/mne_asr.py`, `ccstools/mne_asr_utils.py`): BSD-3-Clause
+     (Dirk Gütlin and Nicolas Barascud).
+   - Other external dependencies declared in `pyproject.toml`: governed by their
+     respective upstream licences (including GPL/copyleft packages such as
+     `bctpy` where applicable).
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
